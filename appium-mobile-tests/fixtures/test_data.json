@@ -1,0 +1,14 @@
+{
+  "validUser": {
+    "username": "bod@example.com",
+    "password": "10203040"
+  },
+  "lockedUser": {
+    "username": "alice@example.com",
+    "password": "10203040"
+  },
+  "invalidUser": {
+    "username": "wrong@example.com",
+    "password": "wrongpass"
+  }
+}
